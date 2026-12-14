@@ -82,7 +82,7 @@ causes a pair of complex conjugate eigenvalues of $J(N^*, P^*)$ to cross into th
 
 ![Side-by-side phase portraits of the Rosenzweig–MacArthur system showing a stable inward spiral for moderate carrying capacity and a closed limit cycle for high carrying capacity.](/images/blog/dynamical-systems-stochastic-modeling/deterministic-phase-portrait.svg)
 
-*Figure 1. Phase-plane geometry of the deterministic Rosenzweig–MacArthur system ($r=1.0$, $a=1.2$, $h=0.8$, $e=0.6$, $m=0.35$, critical threshold $K_c \approx 2.86$). Left: for $K = 1.8$, trajectories spiral inward to a stable equilibrium. Right: for $K = 3.6$, the equilibrium loses stability and trajectories converge onto a sustained limit cycle.*
+*Figure 1. Phase-plane geometry of the deterministic Rosenzweig–MacArthur system ($r=1.0$, $a=1.2$, $h=0.8$, $e=0.6$, $m=0.35$, critical threshold $K_c \approx 2.86$). Left: for $K = 1.8$, trajectories spiral inward to a stable equilibrium. Right: for $K = 4.5$, the equilibrium loses stability and trajectories converge onto a sustained limit cycle.*
 
 ## 3. Why deterministic trajectories fail near boundaries
 
@@ -207,7 +207,7 @@ Integrating an ensemble of $M = 1,000$ trajectories with $\sigma_N = \sigma_P = 
 
 ![Phase-plane sample paths wandering off the deterministic limit cycle alongside time-series Monte Carlo quantile bands showing predator extinction.](/images/blog/dynamical-systems-stochastic-modeling/stochastic-ensemble.svg)
 
-*Figure 3. Monte Carlo simulation ($M = 1,000$ paths, $\Delta t = 0.01$, $\sigma_N = \sigma_P = 0.09$) of the stochastic Rosenzweig–MacArthur model in the limit-cycle regime ($K = 3.6$). Left: individual stochastic trajectories diffuse around the deterministic limit cycle and collapse onto the $P = 0$ axis. Right: the deterministic curve oscillates indefinitely, whereas the stochastic ensemble median and quantile bands show progressive extinction.*
+*Figure 3. Monte Carlo simulation ($M = 1,000$ paths, $\Delta t = 0.01$, $\sigma_N = \sigma_P = 0.18$) of the stochastic Rosenzweig–MacArthur model in the limit-cycle regime ($K = 4.5$). Left: individual stochastic trajectories diffuse around the deterministic limit cycle and collapse onto the $P = 0$ axis. Right: the deterministic curve oscillates indefinitely, whereas the stochastic ensemble median and quantile bands show progressive extinction.*
 
 ## 8. From sample paths to probability densities: The Fokker–Planck equation
 
